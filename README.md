@@ -11,4 +11,4 @@ The program will write `ass_3_output.json`, which contains the MST results for b
 
 ---
 
-The complete analytical report was submitted in moodle.
+The complete analytical report is in the `REPORT.pdf` file.
